@@ -54,3 +54,7 @@ Describe the current behavior only. Put the history of a change in the commit me
 To add a new topic, create a file in `rules/`, add it to the list above, and add an import line for it to `rules/index.md`. The import of the index in your instruction files doesn't change.
 
 Format markdown after editing it, using the command in `AGENTS.md`.
+
+## Setup
+
+With [pre-commit](https://pre-commit.com/) installed, run `pre-commit install` once in a fresh clone, so the hooks in `.pre-commit-config.yaml` run on each commit.

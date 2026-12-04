@@ -1,0 +1,38 @@
+repos:
+  # General file checks, for any language.
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-added-large-files
+      - id: check-case-conflict
+      - id: check-json
+      - id: check-merge-conflict
+      - id: check-toml
+      - id: check-yaml
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+  # Secret scanning. The first hook scans the staged changes. The second scans
+  # the whole history, for CI, where nothing is staged.
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.0
+    hooks:
+      - id: gitleaks
+      - id: gitleaks
+        alias: gitleaks-history
+        name: gitleaks (history)
+        entry: gitleaks git --redact --verbose
+        stages: [manual]
+  # GitHub Actions workflow linting, for the sample workflow too.
+  - repo: https://github.com/rhysd/actionlint
+    rev: v1.7.12
+    hooks:
+      - id: actionlint
+        files: ^(\.github/workflows/|samples/github-actions-checks\.yml$)
+  # Markdown formatting. The frontmatter plugin keeps YAML frontmatter intact.
+  - repo: https://github.com/hukkin/mdformat
+    rev: 1.0.0
+    hooks:
+      - id: mdformat
+        additional_dependencies:
+          - mdformat-gfm==1.0.0
+          - mdformat-frontmatter==2.2.0
