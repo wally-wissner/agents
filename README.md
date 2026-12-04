@@ -1,6 +1,6 @@
 # agents
 
-My agentic workflow: markdown files that agents read at the start of a session — rules, instructions, and reference material. There is no code in this repo.
+My agentic workflow: markdown files that agents read at the start of a session — rules, instructions, and reference material — plus sample files that rules point to. There is no code in this repo.
 
 ## Layout
 
@@ -14,8 +14,14 @@ My agentic workflow: markdown files that agents read at the start of a session �
 - `documentation.md`: comments and docs.
 - `version-control.md`: commits, branches, and merges.
 - `security.md`: secrets, untrusted input, access control, cryptography, and untrusted code and content.
+- `new-projects.md`: the files and checks to set up when creating a new project.
 
 `enforcement.md` sits beside them but is reference material, not a rule: it lists the settings and hooks that enforce the rules that can't bend. `index.md` doesn't import it. Settings files have no import mechanism, so apply its settings and script to each machine once, by hand.
+
+`samples/` holds files that rules tell agents to start from. They aren't loaded into a session:
+
+- `pre-commit-config.yaml`: pre-commit hooks for file checks, secret scanning, formatting, linting, and tests.
+- `github-actions-checks.yml`: a GitHub Actions workflow that runs those hooks.
 
 ## Using the rules
 

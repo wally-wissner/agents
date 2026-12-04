@@ -5,3 +5,4 @@
 @./documentation.md
 @./version-control.md
 @./security.md
+@./new-projects.md
