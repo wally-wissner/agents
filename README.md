@@ -57,4 +57,4 @@ Format markdown after editing it, using the command in `AGENTS.md`.
 
 ## Setup
 
-With [pre-commit](https://pre-commit.com/) installed, run `pre-commit install` once in a fresh clone, so the hooks in `.pre-commit-config.yaml` run on each commit.
+With [pre-commit](https://pre-commit.com/) installed, run `pre-commit install` once in a fresh clone, so the hooks in `.pre-commit-config.yaml` run on each commit. CI runs the same hooks on every pull request and every push to `main`.
