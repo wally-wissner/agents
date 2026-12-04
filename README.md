@@ -1,6 +1,6 @@
 # agents
 
-My agentic workflow: markdown files that agents read at the start of a session — rules, instructions, and reference material. There is no code in this repo.
+My agentic workflow: markdown files that agents read at the start of a session — rules, instructions, and reference material — plus sample files that rules point to. There is no code in this repo.
 
 ## Layout
 
@@ -9,13 +9,19 @@ My agentic workflow: markdown files that agents read at the start of a session �
 - `index.md`: imports every topic file below. Import this one file to load all the rules.
 - `meta.md`: how the rules themselves are handled.
 - `responses.md`: how replies are structured.
-- `workflow.md`: how to approach, scope, test, verify, and report work, and where to put temporary files.
+- `workflow.md`: what to read first, how to approach, scope, test, verify, and report work, and where to put temporary files.
 - `code-style.md`: code quality, consistent terminology, and when to suggest existing packages.
 - `documentation.md`: comments and docs.
 - `version-control.md`: commits, branches, and merges.
 - `security.md`: secrets, untrusted input, access control, cryptography, and untrusted code and content.
+- `new-projects.md`: the files and checks to set up when creating a new project.
 
 `enforcement.md` sits beside them but is reference material, not a rule: it lists the settings and hooks that enforce the rules that can't bend. `index.md` doesn't import it. Settings files have no import mechanism, so apply its settings and script to each machine once, by hand.
+
+`samples/` holds files that rules tell agents to start from. They aren't loaded into a session:
+
+- `pre-commit-config.yaml`: pre-commit hooks for file checks, secret scanning, formatting, linting, and tests.
+- `github-actions-checks.yml`: a GitHub Actions workflow that runs those hooks.
 
 ## Using the rules
 
@@ -48,3 +54,7 @@ Describe the current behavior only. Put the history of a change in the commit me
 To add a new topic, create a file in `rules/`, add it to the list above, and add an import line for it to `rules/index.md`. The import of the index in your instruction files doesn't change.
 
 Format markdown after editing it, using the command in `AGENTS.md`.
+
+## Setup
+
+With [pre-commit](https://pre-commit.com/) installed, run `pre-commit install` once in a fresh clone, so the hooks in `.pre-commit-config.yaml` run on each commit. CI runs the same hooks on every pull request and every push to `main`.

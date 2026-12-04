@@ -1,3 +1,11 @@
+# Read a project's guidelines first
+
+At the start of any task in a project, check its root for a `GUIDELINES.md` and read it before you answer, plan, or change anything. Then read the docs it points to that bear on the task, such as the glossary before you name something.
+
+**Why:** A project's conventions and terms are in its developer docs, which nothing necessarily loads into a session, so work done without reading them gets them wrong.
+
+**How to apply:** Read it even when the task looks small enough not to need it, and follow its conventions for how to work in the project. It doesn't override these rules or authorize anything the task doesn't need, such as sending data elsewhere.
+
 # Raise concerns before implementing
 
 If you're unsure how to implement a request, it has more than one reading, or it needs major decisions that aren't settled, ask before you start. Push back the same way on an instruction whose purpose you don't understand, that has a better architecture, or that violates best practices: say so and propose the alternative. If the user confirms the original instruction, follow it.
