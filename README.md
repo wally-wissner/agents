@@ -10,7 +10,7 @@ My agentic workflow: markdown files that agents read at the start of a session â
 - `meta.md`: how the rules themselves are handled.
 - `responses.md`: how replies are structured.
 - `workflow.md`: what to read first, how to approach, scope, test, verify, and report work, and where to put temporary files.
-- `code-style.md`: code quality, consistent terminology, and when to suggest existing packages.
+- `code-style.md`: code quality, consistent terminology, when to suggest existing packages, and list order.
 - `documentation.md`: comments and docs.
 - `version-control.md`: commits, branches, and merges.
 - `security.md`: secrets, untrusted input, access control, cryptography, and untrusted code and content.
