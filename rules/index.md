@@ -1,8 +1,8 @@
-@./meta.md
-@./responses.md
-@./workflow.md
 @./code-style.md
 @./documentation.md
-@./version-control.md
-@./security.md
+@./meta.md
 @./new-projects.md
+@./responses.md
+@./security.md
+@./version-control.md
+@./workflow.md
