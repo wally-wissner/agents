@@ -18,7 +18,7 @@ When you create a new project, include a `README.md` that covers its purpose, se
 
 When you create a new project, include a `GLOSSARY.md` at its root that gives each concept one name and lists the words to avoid for it.
 
-**Why:** A concept with several names reads as several concepts. Writing down the words not to use keeps synonyms from creeping back in.
+**Why:** Writing down the words not to use keeps synonyms from creeping back in (see Reuse the project's terms).
 
 **How to apply:** Write it in this shape:
 

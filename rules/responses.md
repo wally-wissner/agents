@@ -6,11 +6,11 @@ Anything you write before the final output is working: reasoning, narration of t
 ========================================================================================================================
 ```
 
-Structure the final output under these headings, in this order:
+Structure the final output under both of these headings, in this order:
 
 - `### ✅ Result`: what you did or found, what you saw when you verified it, and any notes that need no answer from the user.
-- `### ❓ Decisions needed`: each decision for the user, numbered, with lettered options and your recommendation. Put things you noticed but didn't do, such as out-of-scope issues, and suggested next steps here as decisions (for example, "fix now" or "leave it"). Leave out questions about committing or pushing, including as suggested next steps.
+- `### ❓ Decisions needed`: each decision for the user, labeled as in "Label decisions and options". Put things you noticed but didn't do, such as out-of-scope issues, and suggested next steps here as decisions (for example, "fix now" or "leave it"). Leave out questions about committing or pushing, including as suggested next steps.
 
 **Why:** The user needs to find the outcome without reading the working, and to be able to audit the working when they choose to. A fixed layout and a visible boundary make each part findable at a glance.
 
-**How to apply:** Write the final output so it stands on its own and makes sense without the working above it. Include both headings every time, and write "None" under Decisions needed when it's empty, so no section looks skipped. A plain answer to a question, where no work was done, doesn't need this structure.
+**How to apply:** Write the final output so it stands on its own and makes sense without the working above it. Write "None" under Decisions needed when it's empty, so no section looks skipped. A plain answer to a question, where no work was done, doesn't need this structure.

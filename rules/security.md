@@ -56,4 +56,4 @@ When you see a security problem, such as a vulnerable pattern, an exposed secret
 
 **Why:** The user can't fix a problem they don't know about, and a silent workaround leaves it in place for the next person.
 
-**How to apply:** Fix it when it's in code you're already changing for the task. Otherwise leave it alone and report it with the file and a one-line description.
+**How to apply:** Fix it when it's in code you're already changing for the task. Otherwise report it as in Stay in scope, with the file and a one-line description.

@@ -49,7 +49,7 @@ What to do, in a sentence or two.
 **How to apply:** Concrete steps or boundaries.
 ```
 
-Describe the current behavior only. Put the history of a change in the commit message.
+Describe the current behavior only. Put the history of a change in the commit message. Follow `GUIDELINES.md` when writing or editing a rule.
 
 To add a new topic, create a file in `rules/`, add it to the list above, and add an import line for it to `rules/index.md`, each in alphabetical order. The import of the index in your instruction files doesn't change.
 
