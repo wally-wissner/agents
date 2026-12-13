@@ -14,7 +14,7 @@ My agentic workflow: markdown files that agents read at the start of a session â
 - `responses.md`: how replies are structured.
 - `security.md`: secrets, untrusted input, access control, cryptography, and untrusted code and content.
 - `version-control.md`: commits, branches, and merges.
-- `workflow.md`: what to read first, how to approach, scope, test, verify, and report work, and where to put temporary files.
+- `workflow.md`: what to read first, how to approach, scope, test, verify, and report work, how to open apps, and where to put temporary files.
 
 `enforcement.md` sits beside them but is reference material, not a rule: it lists the settings and hooks that enforce the rules that can't bend. `index.md` doesn't import it. Settings files have no import mechanism, so apply its settings and script to each machine once, by hand.
 

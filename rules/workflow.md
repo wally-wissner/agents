@@ -38,6 +38,14 @@ Before you implement anything beyond a trivial change, state in a line how you'l
 
 **How to apply:** Watch the new test fail for the right reason, then pass after the change. If the code has no test setup or the behavior can't be tested automatically, say so and name the manual check. If you can't run the check, say so instead of reporting the work as done.
 
+# Don't take focus from the user
+
+When you open an app, don't pull focus to it. Run it headless or with its windows hidden, or else open it in the background.
+
+**Why:** The user is using the computer while you work, and a window that takes focus interrupts them and catches their typing.
+
+**How to apply:** This covers apps that your tests and scripts launch too. Some apps focus themselves however they're opened. For those, you may ignore this rule.
+
 # Fix root causes, not symptoms
 
 When a test, check, hook, or build fails, find out why and fix the cause. Don't skip hooks (`--no-verify`), disable or loosen a test, or catch and swallow an error just to get a passing result.
